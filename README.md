@@ -6,9 +6,7 @@
 
 En este repositorio se comparten los datos que se han utilizado para el **Mapa de Políticas Sociales 2026** [^1]. Contiene las bases de datos que se han utilizado para generar los análisis presentados en el documento. Las bases presentan montos reales, nominales y como porcentaje del presupuesto nacional de partidas y programas sociales y cantidad de beneficiarios y nivel de beneficio de los programas. Las fuentes de datos son el portal del presupuesto abierto del Ministerio de Economía (a través del Portal de Presupuesto Abierto), el Ministerio de Desarrollo Social, el Ministerio de Trabajo, la ANSES y la Agencia Nacional de Discapacidad (a través de pedidos de acceso a la información) e INDEC, con elaboración de los autores.
 
-
-
-[^1]: [Mapa de las Políticas Sociales en la Argentina 2026 : CIAS-Fundar / Andrés Schipani ; Lara Forlino - Ciudad Autónoma de Buenos Aires : Fundar , 2026.)][https://fund.ar/publicacion/mapa-de-las-politicas-sociales-en-la-argentina-2026-politica-social-a-dos-velocidades-inversion-estable-trayectorias-divergentes/](https://fund.ar/publicacion/mapa-de-las-politicas-sociales-en-la-argentina-2026-politica-social-a-dos-velocidades-inversion-estable-trayectorias-divergentes/)
+[^1]: [Mapa de las Políticas Sociales en la Argentina 2026 : CIAS-Fundar / Andrés Schipani ; Lara Forlino - Ciudad Autónoma de Buenos Aires : Fundar , 2026.)](https://fund.ar/publicacion/mapa-de-las-politicas-sociales-en-la-argentina-2026-politica-social-a-dos-velocidades-inversion-estable-trayectorias-divergentes/)
 
 
 **Cita Sugerida:**
